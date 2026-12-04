@@ -69,7 +69,7 @@
 ### 2026.8 National Institution for Academic Degrees and Quality Enhancement of Higher Education
 - Bachelor of Science in Biology
 ### 2011.4～2015.11 Jichi Medical University
-- Student(Dropped out), School of Medicine
+- Student(Dropped out), School of Medicine - Division of Medicine
 ### 2007.4～2010.3 Nagano Prefectural Nagano Senior High School
 - Student
 
