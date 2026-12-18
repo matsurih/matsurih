@@ -78,9 +78,10 @@
 - 応用情報技術者 @2017Spring
 - システムアーキテクト @2017Autumn
 - 情報処理安全確保支援士 @2018Spring / Registered @2018.10-2019.9
-- Kaggle
+- Kaggle Competitions Master
   - RSNA Knee Abnormality Detection #22/6425 (Solo Gold)
-  - The Pokémon Company - PTCG AI Battle Challenge Simulation #43/6807 (Solo Silver)
+  - The Pokémon Company - PTCG AI Battle Challenge Simulation #43/6807 (Silver)
+  - Enveda CASMI 2026 - Molecule ID From Mass Spectra #108/7276 (Silver)
 
 ## ソーシャル
 - [GitHub](https://github.com/matsurih)
